@@ -2,7 +2,7 @@
 
 # Scanner P-208II
 
-Eine kleine Mac-App für den Dokumentenscanner Canon imageFORMULA P-208II. Ohne Canon-Software, ohne eigenen Treiber.
+Eine kleine Mac-App für den Dokumentenscanner Canon imageFORMULA P-208II. Ohne Canon-Software, ohne zusätzlichen Treiber.
 
 [English](README.md)
 
